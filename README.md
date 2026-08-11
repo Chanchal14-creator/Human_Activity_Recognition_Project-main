@@ -1,5 +1,5 @@
 # Human Activity Recognition
-# Human Activity Recognition
+
 
 A Python-based **Human Activity Recognition (HAR)** project that uses a pre-trained Deep Learning model and OpenCV to detect human activities from video or webcam input.
 
